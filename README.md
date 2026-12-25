@@ -1,5 +1,7 @@
 # 批量创建网站快捷方式程序
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 此项目为[批量创建网站快捷方式脚本](https://github.com/zrtnb6/WebShortcut-BatchScript)的延伸，增加了图形化界面，支持拖拽等
 
 一个简单实用的 Windows 图形界面工具，支持**批量生成网址快捷方式**（.url 文件），方便收藏管理网页 
